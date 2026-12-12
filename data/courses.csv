@@ -1,0 +1,102 @@
+course_id,course_name,credit_hours,course_type,weekly_contact_hours
+CS101,Programming Fundamentals,3,lecture,3
+CS101L,Programming Fundamentals Lab,1,lab,2
+CS204,Data Structures,3,lecture,3
+CS204L,Data Structures Lab,1,lab,2
+IT210,Database Systems,3,lecture,3
+IT210L,Database Systems Lab,1,lab,2
+ENG105,Academic English,2,lecture,2
+BUS110,Introduction to Management,3,lecture,3
+AI220,Introduction to Artificial Intelligence,3,lecture,3
+GSC 114,Applied Physics,2,lecture,2
+GSL 113,Applied Physics Lab,1,lab,1
+CSC 114,Introduction to Information & Communication Technology,2,lecture,2
+CSL 114,Introduction to Information & Communication Technology Lab,1,lab,1
+CSC 113,Computer Programming,3,lecture,3
+CSL 113,Computer Programming Lab,1,lab,1
+GSC 221,Discrete Mathematics,3,lecture,3
+ISL 101 / HSS 116,Islamic Studies / Ethics,2,lecture,2
+ENG 101,Functional English,3,lecture,3
+GSC 122,Probability and Statistics,3,lecture,3
+CSC 210,Object Oriented Programming,3,lecture,3
+CSL 210,Object Oriented Programming Lab,1,lab,1
+CEN 122,Digital Design,2,lecture,2
+CEL 122,Digital Design Lab,1,lab,1
+GSC 110,Applied Calculus and Analytical Geometry,3,lecture,3
+CSC 309,Professional Practices,3,lecture,3
+PAK 103,Pakistan Studies & Global Perspective,2,lecture,2
+ISL 203,Fahm-e-Quran - I,1,lecture,1
+HSS 219,Civic and Community Engagement,2,lecture,2
+GSC 121,Linear Algebra,3,lecture,3
+HSS 423,Entrepreneurship,2,lecture,2
+CSC 320,Operating System,3,lecture,3
+CSL 320,Operating System Lab,1,lab,1
+CSC 221,Data Structure & Algorithm,3,lecture,3
+CSL 221,Data Structure & Algorithm Lab,1,lab,1
+CSC 220,Database Management Systems,3,lecture,3
+CSL 220,Database Management Systems Lab,1,lab,1
+ECO457 / CSE 304 / MGT 435,Optional Economics / Digital Marketing & E-Commerce / Project Management,3,lecture,3
+CEN 327,Computer Organization & Architecture,2,lecture,2
+CEL 327,Computer Organization & Architecture Lab,1,lab,1
+ENG 123,Expository Writing,3,lecture,3
+SEN 220,Software Engineering,3,lecture,3
+CSC 321,Design and Analysis of Algorithms,3,lecture,3
+PAK 109,Ideology & Constitution of Pakistan,2,lecture,2
+ISL 204,Fahm-ul Quran II,1,lecture,1
+CSC 315,Theory of Automata,3,lecture,3
+CSC 407,Information Security,3,lecture,3
+CEN 223,Computer Communication & Networks,3,lecture,3
+CEL 223,Computer Communication & Networks Lab,1,lab,1
+HSS 222,Social Sciences,2,lecture,2
+AIC 201,Artificial Intelligence,3,lecture,3
+AIL 201,Artificial Intelligence Lab,1,lab,1
+IDS Optional,IDS Optional,3,lecture,3
+SOC 110 / ETH 102,Islamic Studies / Ethics,2,lecture,2
+ECO 520,Economics,3,lecture,3
+ENV 120,Introduction to Environment and Sustainability,3,lecture,3
+QUR 112,Quantitative Reasoning - II,3,lecture,3
+ACC 101,Principles of Accounting,3,lecture,3
+QTM 205,Statistical Inference & Quantitative Research,3,lecture,3
+ACC 102,Financial Accounting,3,lecture,3
+ENG 214,Business Communication,3,lecture,3
+MKT 231,Marketing Management,3,lecture,3
+PAK 105,Pakistan Studies,2,lecture,2
+MKT 110,Principles of Marketing,3,lecture,3
+MGT 111,Principles of Management,3,lecture,3
+QUR 111,Quantitative Reasoning - I,3,lecture,3
+GEO 207,Applications of Information and Communication Technologies,2,lecture,2
+GEL 207,Applications of Information and Communication Technologies Lab,1,lab,1
+HSS 301,Social & Psychological Development,2,lecture,2
+HSS 131,Data Analytics,3,lecture,3
+MGT 242,Organizational Theory & Behaviour,3,lecture,3
+MGT 363,Entrepreneurship,2,lecture,2
+FIN 501,Business Finance,3,lecture,3
+ACC 203,Cost Accounting,3,lecture,3
+FIN 202,Financial Management,3,lecture,3
+DMS 201,Digital Marketing & Social Media Strategy,3,lecture,3
+SCM 360,Supply Chain Management,3,lecture,3
+HRM 353,Human Resource Management,3,lecture,3
+ACC 304,Managerial Accounting,3,lecture,3
+EDB 301,E-Commerce and Digital Business,3,lecture,3
+OPM 360,Operations & Production Management,3,lecture,3
+MGT 301,Business Law,3,lecture,3
+BRM 401,Business Research Methods,3,lecture,3
+FIN 649,Islamic Banking and Finance,3,lecture,3
+AIB 402,AI in Business,3,lecture,3
+MGT 463,Corporate Skills,3,lecture,3
+RGS 490,Capstone Project,3,lecture,3
+ACC 622,Accounting Information Systems,3,lecture,3
+FIN 525,Algorithmic and Quantitative Trading,3,lecture,3
+MKT 695,Agriculture Marketing,3,lecture,3
+HRM 620,AI in HRM,3,lecture,3
+ENT 622,Business Growth and Entrepreneurial Finance,3,lecture,3
+SCM 660,Blockchain,3,lecture,3
+BAE 601,Applications of Artificial Intelligence in Business Administration,3,lecture,3
+DBE 601,Artificial Intelligence in Digital Marketing,3,lecture,3
+IBF 601,Islamic Banking Deposit Products & Treasury Operations,3,lecture,3
+PME 601,Business Ethics and Governance,3,lecture,3
+FIN 608,Advanced Corporate Reporting,3,lecture,3
+FIN 612,Analysis of Financial Statements,3,lecture,3
+MKT 672,B to B and Personal Selling,3,lecture,3
+MKT 662,Brand Management,3,lecture,3
+HRM 691,Career Planning and Strategic Compensation Management,3,lecture,3

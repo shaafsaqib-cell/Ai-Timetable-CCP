@@ -1,0 +1,31 @@
+room_id,room_name,room_capacity,room_type
+F1,First Floor Classroom F1,40,lecture
+F2,First Floor Classroom F2,40,lecture
+F3,First Floor Classroom F3,40,lecture
+F4,First Floor Classroom F4,40,lecture
+F5,First Floor Classroom F5,40,lecture
+F6,First Floor Classroom F6,40,lecture
+F7,First Floor Classroom F7,40,lecture
+F8,First Floor Classroom F8,40,lecture
+F9,First Floor Classroom F9,40,lecture
+T1,Third Floor Classroom T1,40,lecture
+T2,Third Floor Classroom T2,40,lecture
+T3,Third Floor Classroom T3,40,lecture
+T4,Third Floor Classroom T4,40,lecture
+T5,Third Floor Classroom T5,40,lecture
+T6,Third Floor Classroom T6,40,lecture
+T7,Third Floor Classroom T7,40,lecture
+T8,Third Floor Classroom T8,40,lecture
+T9,Third Floor Classroom T9,40,lecture
+FT1,Fourth Floor Classroom FT1,40,lecture
+FT2,Fourth Floor Classroom FT2,40,lecture
+FT3,Fourth Floor Classroom FT3,40,lecture
+FT4,Fourth Floor Classroom FT4,40,lecture
+FT5,Fourth Floor Classroom FT5,40,lecture
+FT6,Fourth Floor Classroom FT6,40,lecture
+FT7,Fourth Floor Classroom FT7,40,lecture
+LAB-P1,Second Floor Programming Lab 1,40,lab
+LAB-P2,Second Floor Programming Lab 2,40,lab
+LAB-P3,Second Floor Programming Lab 3,40,lab
+LAB-N1,Second Floor Networking Lab 1,40,lab
+LAB-N2,Second Floor Networking Lab 2,40,lab

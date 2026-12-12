@@ -1,0 +1,40 @@
+course_id,course_name,credit_hours,course_type,weekly_contact_hours,semester
+MKT 110,Principles of Marketing,3,lecture,3,1
+MGT 111,Principles of Management,3,lecture,3,1
+QUR 111,Quantitative Reasoning - I,3,lecture,3,1
+GEO 207,Applications of Information and Communication Technologies,2,lecture,2,1
+GEL 207,Applications of Information and Communication Technologies Lab,1,lab,1,1
+HSS 301,Social & Psychological Development,2,lecture,2,4
+HSS 131,Data Analytics,3,lecture,3,4
+MGT 242,Organizational Theory & Behaviour,3,lecture,3,4
+MGT 363,Entrepreneurship,2,lecture,2,4
+FIN 501,Business Finance,3,lecture,3,4
+ACC 203,Cost Accounting,3,lecture,3,5
+FIN 202,Financial Management,3,lecture,3,5
+DMS 201,Digital Marketing & Social Media Strategy,3,lecture,3,5
+SCM 360,Supply Chain Management,3,lecture,3,5
+HRM 353,Human Resource Management,3,lecture,3,5
+ACC 304,Managerial Accounting,3,lecture,3,6
+EDB 301,E-Commerce and Digital Business,3,lecture,3,6
+OPM 360,Operations & Production Management,3,lecture,3,6
+MGT 301,Business Law,3,lecture,3,6
+BRM 401,Business Research Methods,3,lecture,3,7
+FIN 649,Islamic Banking and Finance,3,lecture,3,7
+AIB 402,AI in Business,3,lecture,3,7
+MGT 463,Corporate Skills,3,lecture,3,8
+RGS 490,Capstone Project,3,lecture,3,8
+ACC 622,Accounting Information Systems,3,lecture,3,6
+FIN 525,Algorithmic and Quantitative Trading,3,lecture,3,6
+MKT 695,Agriculture Marketing,3,lecture,3,6
+HRM 620,AI in HRM,3,lecture,3,6
+ENT 622,Business Growth and Entrepreneurial Finance,3,lecture,3,6
+SCM 660,Blockchain,3,lecture,3,6
+BAE 601,Applications of Artificial Intelligence in Business Administration,3,lecture,3,6
+DBE 601,Artificial Intelligence in Digital Marketing,3,lecture,3,6
+IBF 601,Islamic Banking Deposit Products & Treasury Operations,3,lecture,3,7
+PME 601,Business Ethics and Governance,3,lecture,3,7
+FIN 608,Advanced Corporate Reporting,3,lecture,3,7
+FIN 612,Analysis of Financial Statements,3,lecture,3,7
+MKT 672,B to B and Personal Selling,3,lecture,3,7
+MKT 662,Brand Management,3,lecture,3,7
+HRM 691,Career Planning and Strategic Compensation Management,3,lecture,3,7

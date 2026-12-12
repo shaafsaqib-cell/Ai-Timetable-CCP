@@ -1,0 +1,149 @@
+serial_number,section_id,course_name,instructor_name
+1,ADP (CS)-4 (A) Evening,Database Management Systems,SEHRISH RIAZ
+2,BS (AI)-1 (A) Morning,Computer Programming,HAFIZ NOMAN SARWAR
+3,BS (AI)-3 (A) Morning,Data Structures & Algorithm,HAFIZ NOMAN SARWAR
+4,BS (CS)-1 (A) Morning,Computer Programming,MEHREEN TARIQ
+5,BS (CS)-1 (B) Morning,Computer Programming,MR. HUSNAIN IQBAL
+6,BS (CS)-2 (A) Morning,Object Oriented Programming,RIZWAN KHALID
+7,BS (CS)-3 (A) Morning,Data Structures & Algorithm,MS. ZOOBIA FATIMA
+8,BS (CS)-3 (B) Morning,Data Structures & Algorithm,MS. ZOOBIA FATIMA
+9,BS (CS)-4 (A) Morning,Software Engineering,AYESHA SHER ALI SHAKER
+10,BS (CS)-5 (A) Morning,Operating System,RABIA MASOOD
+11,BS (CS)-5 (B) Morning,Operating System,MUHAMMAD MUDASSAR
+12,BS (CS)-6 (A) Morning,Introduction to Data Science,KHAWAJA QASIM
+13,BS (CS)-7 (B) Morning,Mobile Application Development,RABIA MASOOD
+14,BS (IT)-1 (A) Morning,Discrete Mathematics,SUMMAIRA NOSHEEN
+15,BS (IT)-2 (A) Morning,Object Oriented Programming,SARAH CHAUDHRY
+16,BS (IT)-3 (A) Morning,Data Structures & Algorithm,MARYAM SHABBIR
+17,BS (IT)-4 (A) Morning,Design & Analysis of Algorithms,SUMMAIRA NOSHEEN
+18,BS (IT)-5 (A) Morning,Database Management System,HOOR FATIMA
+19,BS (IT)-6 (A) Morning,Computer Organization and Assembly Language,FARWA KHALID
+20,MS-AI-1 (A) Evening,Advanced Artificial Intelligence,DR. ASIF MASOOD
+21,MS-AI-3 (A) Evening,Machine Learning,DR. AMIN ULLAH
+22,PHD [CS]-1 (A) Evening,Research Methods in PhD Studies,ANSAR SIDDIQUE
+23,ADP (CS)-4 (A) Evening,Critical Thinking,SOHAIB
+24,BS (AI)-1 (A) Morning,Discrete Mathematics,IQRA NAZIR
+25,BS (AI)-3 (A) Morning,Linear Algebra,IQRA NAZIR
+26,BS (CS)-0 (S) Morning,Compiler Construction,SIDRA RAMZAN
+27,BS (CS)-1 (A) Morning,Discrete Mathematics,SADIA AKHTER
+28,BS (CS)-1 (B) Morning,Discrete Mathematics,SADIA AKHTER
+29,BS (CS)-2 (A) Morning,Probability & Statistics,SADIA AKHTER
+30,BS (CS)-3 (A) Morning,Linear Algebra,IQRA SHAHID
+31,BS (CS)-3 (B) Morning,Linear Algebra,IQRA SHAHID
+32,BS (CS)-4 (A) Morning,Entrepreneurship,SYED KHURRAM ALI JAFFERY
+33,BS (CS)-6 (A) Morning,Compiler Construction,NOOR FATIMA
+34,BS (CS)-7 (B) Morning,Organizational Theory and Behavior,RABIA ABRAR
+35,BS (CS)-7 (B) Morning,Organizational Theory and Behavior,RABIA ABRAR
+36,BS (CS)-8 (A) Morning,Data Mining,MUHAMMAD MUDASSAR
+37,BS (IT)-1 (A) Morning,Computer Programming,JUNAID ASGHAR
+38,BS (IT)-2 (A) Morning,Applied Calculus & Analytical Geometry,ANIQA NAEEM
+39,BS (IT)-3 (A) Morning,Linear Algebra,ANIQA NAEEM
+40,BS (IT)-4 (A) Morning,Web Systems & Technologies,FARWA KHALID
+41,BS (IT)-5 (A) Morning,Human Computer Interaction,MS. RIDA FATIMA
+42,BS (IT)-6 (A) Morning,Mobile Application Development,MUHAMMAD FARAN ASLAM
+43,BS (IT)-7 (A) Morning,Introduction to Machine Learning,MARYAM SHABBIR
+44,BS (IT)-8 (A) Morning,Islamic Studies,MUHAMMAD MUAVIA NADEEM
+45,BS (IT)-7 (A) Morning,Introduction to Machine Learning,MARYAM SHABBIR
+46,BS (IT)-8 (A) Morning,Islamic Studies,MUHAMMAD MUAVIA NADEEM
+47,ADP (CS)-4 (A) Evening,Computer Organization & Assembly Language,SEHRISH RIAZ
+48,BS (AI)-1 (A) Morning,Applied Physics,FATIMA ASLAM
+49,BS (AI)-3 (A) Morning,Computer Organization & Assembly Language,VARDHA MAZHAR BUTT
+50,BS (CS)-1 (A) Morning,Applied Physics,FATIMA SIDDIQUI
+51,BS (CS)-1 (B) Morning,Applied Physics,FATIMA SIDDIQUI
+52,BS (CS)-2 (A) Morning,Digital Design,MUNAZZA SHER
+53,BS (CS)-3 (A) Morning,Civic & Community Engagement,MEHAK YASEEN
+54,BS (CS)-3 (B) Morning,Civic & Community Engagement,MEHAK YASEEN
+55,BS (CS)-5 (A) Morning,Computer Architecture,DR. ASIF MASOOD
+56,BS (CS)-5 (B) Morning,Computer Architecture,DR. ASIF MASOOD
+57,BS (CS)-7 (B) Morning,Machine Learning,KHAWAJA QASIM
+58,BS (CS)-8 (A) Morning,Principles of Marketing,RAMSHAH ARSHAD
+59,BS (IT)-1 (A) Morning,Applied Physics,DR. HAFSA FAIZ
+60,BS (IT)-2 (A) Morning,Digital Design,DR. AMIN ULLAH
+61,BS (IT)-3 (A) Morning,Computer Communication & Networks,DR. AMIN ULLAH
+62,BS (IT)-4 (A) Morning,Critical Thinking,ABDUL QADIR
+63,BS (IT)-6 (A) Morning,Content Management,FAIZAN MALIK
+64,BS (IT)-7 (A) Morning,Data Mining,HOOR FATIMA
+65,BS (IT)-8 (A) Morning,Data Mining,MUHAMMAD ZULFIQAR HASAN
+66,MS-AI-1 (A) Evening,Research Methodology,ABDUL HAFEEZ
+67,MS-AI-3 (A) Evening,Deep Learning,DR. NADEEM SARWAR
+68,PHD [CS]-1 (A) Evening,Advanced Neural Networks & Fuzzy Logic,DR. IRAM NOREEN
+69,ADP (CS)-4 (A) Evening,Software Engineering,SOHAIB
+70,BS (AI)-1 (A) Morning,Introduction to Information & Communication Technology,MUHAMMAD UMAR HAMEED
+71,BS (AI)-3 (A) Morning,Programming for Artificial Intelligence,VARDHA MAZHAR BUTT
+72,BS (CS)-1 (A) Morning,Introduction to Information & Communication Technology,MR. HUSNAIN IQBAL
+73,BS (CS)-1 (B) Morning,Introduction to Information & Communication Technology,RIZWAN KHALID
+74,BS (CS)-2 (A) Morning,Applied Calculus & Analytical Geometry,IQRA SHAHID
+75,BS (CS)-3 (A) Morning,Entrepreneurship,SYED KHURRAM ALI JAFFERY
+76,BS (CS)-3 (B) Morning,Entrepreneurship,SYED KHURRAM ALI JAFFERY
+77,BS (CS)-4 (A) Morning,Computer Organization & Assembly Language,ZAHID BASHIR
+78,BS (CS)-6 (A) Morning,Introduction to Cloud Computing,DR. NADEEM SARWAR
+79,BS (CS)-7 (B) Morning,Deep Learning,DR. MUHAMMAD SAQIB SOHAIL
+80,BS (CS)-8 (A) Morning,Computer Vision,UMAIR SHAFIQ KHAN
+81,BS (IT)-1 (A) Morning,Introduction to Information & Communication Technology,SARAH CHAUDHRY
+82,BS (IT)-2 (A) Morning,Probability & Statistics,ASMA RIFFAT
+83,BS (IT)-3 (A) Morning,Communication Skills,SIDRA ARSHAD KHAN
+84,BS (IT)-4 (A) Morning,Entrepreneurship,OSAMA KHAN NAZ
+85,BS (IT)-5 (A) Morning,Operating Systems,AMARAH ABDULLAH
+86,BS (IT)-6 (A) Morning,Introduction to Data Science,ABDUL HAFEEZ
+87,BS (IT)-7 (A) Morning,Cyber Security,MUHAMMAD ZUNNURAIN HUSSAIN
+88,BS (IT)-8 (A) Morning,Data Warehousing,DR JUNAID NASIR
+89,ADP (CS)-4 (A) Evening,Technical writing and Presentation skills,ZUKHRUF SHAUKAT
+90,BS (AI)-1 (A) Morning,Islamic Studies,HUMAID ATIF
+91,BS (AI)-3 (A) Morning,Fahm-e-Quran-I,MUHAMMAD WAQAS JAMIL
+92,BS (CS)-1 (A) Morning,Islamic Studies,HUMAID ATIF
+93,BS (CS)-1 (B) Morning,Islamic Studies,HUMAID ATIF
+94,BS (CS)-2 (A) Morning,Functional English,SOMIA SAIF
+95,BS (CS)-4 (A) Morning,Critical Thinking,ABDUL QADIR
+96,BS (CS)-5 (A) Morning,Theory of Automata,TAHIR IQBAL
+97,BS (CS)-5 (B) Morning,Theory of Automata,MUHAMMAD SAOOD
+98,BS (CS)-6 (A) Morning,Machine Learning,USMAN ANWAR
+99,BS (IT)-1 (A) Morning,Islamic Studies,HUMAID ATIF
+100,BS (IT)-2 (A) Morning,Pakistan Studies & Global Perspective,AROOSA FATIMA
+101,BS (IT)-3 (A) Morning,Civic & Community Engagement,YASIR IFTIKHAR
+102,BS (IT)-4 (A) Morning,Expository Writing,MS SOBIA KANWAL
+103,BS (IT)-5 (A) Morning,Information Security,JUNAID ASGHAR
+104,MS-AI-1 (A) Evening,Statistical and Mathematical Methods for Data Analysis,KHAWAJA QASIM
+105,MS-AI-3 (A) Evening,AI for Healthcare Applications,SHAHID MEHMOOD
+106,PHD [CS]-1 (A) Evening,Special Topics in Software Engineering,DR JUNAID NASIR
+107,ADP (CS)-4 (A) Evening,Entrepreneurship,RAHEEL BUTT
+108,BS (AI)-1 (A) Morning,Professional Practices & Ethics,ANNA BASHIR
+109,BS (AI)-3 (A) Morning,Civic & Community Engagement,ZAFAR ALI KHAN
+110,BS (CS)-1 (A) Morning,Functional English,NOSHEEN HUSSAIN
+111,BS (CS)-1 (B) Morning,Functional English,NOSHEEN HUSSAIN
+112,BS (CS)-2 (A) Morning,Pakistan Studies & Global Perspective,ZAFAR ALI KHAN
+113,BS (CS)-3 (A) Morning,Computer Communication & Networks,MUHAMMAD DAWOOD AKRAM
+114,BS (CS)-3 (B) Morning,Computer Communication & Networks,MUHAMMAD DAWOOD AKRAM
+115,BS (CS)-4 (A) Morning,Database Management Systems,MUHAMMAD SAOOD
+116,BS (CS)-5 (A) Morning,Design and Analysis of Algorithms,SUNDAS ASGHAR
+117,BS (CS)-5 (B) Morning,Design and Analysis of Algorithms,SUNDAS ASGHAR
+118,BS (CS)-6 (A) Morning,Human Computer Interaction,SUNDAS ASGHAR
+119,BS (CS)-7 (B) Morning,Advanced Databases,MS. NADIA SHAKIR
+120,BS (CS)-8 (A) Morning,Advanced Databases,MS. NADIA SHAKIR
+121,BS (IT)-1 (A) Morning,Information Security,DR. NADEEM SARWAR
+122,BS (IT)-2 (A) Morning,Professional Practices & Ethics,YASIR IFTIKHAR
+123,BS (IT)-3 (A) Morning,Functional English,MUHAMMAD AZEEM
+124,BS (IT)-5 (A) Morning,Operating Systems,MUHAMMAD SAOOD
+125,BS (IT)-6 (A) Morning,Introduction to Data Science,MUHAMMAD SAOOD
+126,BS (IT)-7 (A) Morning,Artificial Intelligence,DR JUNAID NASIR
+127,BS (IT)-8 (A) Morning,Database Administration and Management,MS. RIDA FATIMA
+128,BS (AI)-3 (A) Morning,Communication Skills,MUHAMMAD AZEEM
+129,BS (CS)-1 (A) Morning,Fundamentals of Mathematics - I,MUHAMMAD DAWOOD AKRAM
+130,BS (CS)-2 (A) Morning,Fundamentals of Mathematics - II,MS. ZOOBIA FATIMA
+131,BS (CS)-3 (A) Morning,Communication Skills,SOMIA SAIF
+132,BS (CS)-3 (B) Morning,Communication Skills,AQSA JAVED
+133,BS (CS)-4 (A) Morning,Expository Writing,AQSA JAVED
+134,BS (CS)-4 (A) Morning,Expository Writing,AQSA JAVED
+135,BS (CS)-5 (A) Morning,Artificial Intelligence,DR. IRAM NOREEN
+136,BS (CS)-5 (B) Morning,Artificial Intelligence,DR. IRAM NOREEN
+137,BS (CS)-7 (B) Morning,Big Data Analytics,UMAIR SHAFIQ KHAN
+138,BS (CS)-8 (A) Morning,Big Data Analytics,AYESHA SHER ALI SHAKER
+139,BS (IT)-1 (A) Morning,Human Computer Interaction,ASIS JAMAL
+140,BS (IT)-3 (A) Morning,Fahm-e-Quran-I,MUHAMMAD MUAVIA NADEEM
+141,BS (IT)-4 (A) Morning,Multivariable Calculus,ASMA RIFFAT
+142,BS (IT)-5 (A) Morning,System and Network Administration,SHAHID MEHMOOD
+143,BS (IT)-6 (A) Morning,IT Infrastructure,AMARAH ABDULLAH
+144,BS (IT)-7 (A) Morning,E Commerce,MUHAMMAD ZULKIFL HASAN
+145,BS (IT)-8 (A) Morning,Virtual Systems & Services,MUHAMMAD ZUNNURAIN HUSSAIN
+146,MS-AI-1 (A) Evening,Fahm-e-Quran-I,HUMAID ATIF
+147,MS-AI-3 (A) Evening,Fahm-e-Quran-II,MUHAMMAD TALHA
+148,PHD [CS]-1 (A) Evening,Fahm-e-Quran-II,HUMAID ATIF
